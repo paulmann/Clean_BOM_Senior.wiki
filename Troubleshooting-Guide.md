@@ -1,5 +1,3 @@
-# Troubleshooting Guide
-
 ## 🔧 Solutions to Common Issues
 
 This guide covers 12 common problems and their solutions.
