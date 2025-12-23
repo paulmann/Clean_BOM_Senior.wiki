@@ -15,6 +15,7 @@ Use this page to find exactly what you're looking for in the Clean BOM Senior do
 ### Core Concepts
 - **[Understanding-BOM-and-CRLF](Understanding-BOM-and-CRLF)** — What BOM is, why it matters, technical details
 - **[File-Types-and-Detection](File-Types-and-Detection)** — 50+ supported file types, auto-detection
+- **[Architecture-Overview](Architecture-Overview)** — System architecture, Mermaid flow diagram, internal components
 
 ### Reference
 - **[Command-Line-Reference](Command-Line-Reference)** — All flags, options, parameters
