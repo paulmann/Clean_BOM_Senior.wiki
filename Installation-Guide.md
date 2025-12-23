@@ -1,5 +1,3 @@
-# Installation Guide
-
 This guide provides comprehensive instructions for installing **Clean BOM Senior** across multiple platforms and environments.
 
 ## System Requirements
