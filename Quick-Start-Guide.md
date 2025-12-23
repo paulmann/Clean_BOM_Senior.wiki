@@ -1,5 +1,3 @@
-# Quick Start Guide
-
 ## 🚀 Get Running in 5 Minutes
 
 This guide covers the essentials to start using **Clean BOM Senior** right now.
