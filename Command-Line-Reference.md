@@ -1,5 +1,3 @@
-# Command-Line Reference
-
 ## 📖 Complete Command Guide
 
 This is the complete reference for all **Clean BOM Senior** command-line options, flags, and parameters.
