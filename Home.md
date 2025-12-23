@@ -21,6 +21,7 @@ Our documentation is organized into focused learning paths:
 - Learn what BOM is and why it matters
 - **[File Types and Detection](File-Types-and-Detection)** — Comprehensive guide to supported formats
 - Understand automatic file type detection mechanisms
+- **[Architecture-Overview](Architecture-Overview)** — System design, execution flow diagram, and internal components
 
 ### 🔧 Reference (10-20 minutes per section)
 - **[Command-Line Reference](Command-Line-Reference)** — Complete CLI documentation
