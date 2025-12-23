@@ -1,5 +1,3 @@
-# Understanding BOM and CRLF
-
 ## 🎯 What You Need to Know
 
 This guide explains the technical concepts behind file encoding issues. Understanding BOM and CRLF will help you prevent problems and use Clean BOM Senior more effectively.
