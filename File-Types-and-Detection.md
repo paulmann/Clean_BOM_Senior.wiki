@@ -1,5 +1,3 @@
-# File Types and Detection
-
 ## 📄 Comprehensive File Type Support
 
 Clean BOM Senior intelligently detects and processes 50+ file types with type-specific handling rules.
