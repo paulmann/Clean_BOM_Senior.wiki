@@ -13,26 +13,31 @@ Whether you're a developer, system administrator, or DevOps engineer, you'll fin
 Our documentation is organized into focused learning paths:
 
 ### 🚀 Quick Start (5-15 minutes)
+
 - **[Quick Start Guide](Quick-Start-Guide)** — Installation, first run, and basic examples
 - Get up and running in minutes with step-by-step instructions
 
 ### 📖 Core Concepts (30-45 minutes)
+
 - **[Understanding BOM and CRLF](Understanding-BOM-and-CRLF)** — Technical deep-dive into BOM types and line endings
 - Learn what BOM is and why it matters
 - **[File Types and Detection](File-Types-and-Detection)** — Comprehensive guide to supported formats
 - Understand automatic file type detection mechanisms
-- **[Architecture-Overview](Architecture-Overview)** — System design, execution flow diagram, and internal 
-- **[Basic-Examples][Basic-Examples]** — Practical examples for all common taskscomponents
+- **[Architecture-Overview](Architecture-Overview)** — System design, execution flow diagram, and internal components
+- **[Basic Examples](Basic-Examples)** — Practical examples for all common tasks
 
 ### 🔧 Reference (10-20 minutes per section)
+
 - **[Command-Line Reference](Command-Line-Reference)** — Complete CLI documentation
 - All flags, options, and parameters explained with examples
 
 ### 🔌 Integration (20-30 minutes)
+
 - **[CI/CD Integration Guide](CI-CD-Integration)** — Automate BOM removal in your pipeline
 - GitHub Actions, GitLab CI, Jenkins, Docker examples
 
 ### 🆘 Support
+
 - **[Troubleshooting Guide](Troubleshooting-Guide)** — Solutions to common issues
 - Diagnostic tools and error resolution
 - **[FAQ](FAQ)** — 40+ frequently asked questions
@@ -44,27 +49,35 @@ Our documentation is organized into focused learning paths:
 ## 🎓 Choose Your Learning Path
 
 ### Path 1: Developer (15 minutes)
+
 You just want to use the tool quickly:
+
 1. Read [Quick Start Guide](Quick-Start-Guide)
 2. Skim [Command-Line Reference](Command-Line-Reference)
 3. Bookmark [Troubleshooting Guide](Troubleshooting-Guide) for later
 
 ### Path 2: DevOps/Team Lead (1-2 hours)
+
 You need complete understanding:
+
 1. Complete [Quick Start Guide](Quick-Start-Guide)
 2. Deep-dive [Understanding BOM and CRLF](Understanding-BOM-and-CRLF)
 3. Study [File Types and Detection](File-Types-and-Detection)
 4. Master [CI/CD Integration Guide](CI-CD-Integration)
 
 ### Path 3: Administrator (1-2 hours)
+
 You manage multiple environments:
+
 1. Start [Understanding BOM and CRLF](Understanding-BOM-and-CRLF)
 2. Review [File Types and Detection](File-Types-and-Detection)
 3. Implement [CI/CD Integration Guide](CI-CD-Integration)
 4. Archive [Troubleshooting Guide](Troubleshooting-Guide)
 
 ### Path 4: Complete Mastery (2-3 hours)
+
 You want to know everything:
+
 1. Complete all sections in order
 2. Practice examples from each guide
 3. Explore advanced scenarios in [FAQ](FAQ)
@@ -92,15 +105,19 @@ You want to know everything:
 ## 💡 Common Use Cases
 
 ### Issue: Files exported from Windows have BOM
+
 **Solution:** Run `clean-bom-senior.sh` on the directory. See [Quick Start Guide](Quick-Start-Guide).
 
 ### Issue: Git shows encoding issues
+
 **Solution:** Use `--fix-gitattributes` flag. See [Troubleshooting Guide](Troubleshooting-Guide).
 
 ### Issue: Need to automate in CI pipeline
+
 **Solution:** Use GitHub Actions integration. See [CI/CD Integration Guide](CI-CD-Integration).
 
 ### Issue: Different file types need different handling
+
 **Solution:** Clean BOM Senior auto-detects. See [File Types and Detection](File-Types-and-Detection).
 
 ---
