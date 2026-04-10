@@ -1,19 +1,32 @@
-## 🚀 Get Running in 5 Minutes
+🚀 Get Running in 5 Minutes
+===========================
 
 This guide covers the essentials to start using **Clean BOM Senior** right now.
 
 ### Prerequisites
 
-- **Linux, macOS, or WSL** (Windows Subsystem for Linux)
-- **Bash** shell (v4.0 or newer)
-- Basic command-line knowledge
-- **Read/write permissions** on target files
+* **Linux, macOS, or WSL** (Windows Subsystem for Linux)
+* **Bash** shell (v4.0 or newer)
+* Basic command-line knowledge
+* **Read/write permissions** on target files
 
 **Windows users:** Use WSL or Git Bash for native support.
 
----
+⚡ Step 1: Install Clean BOM Senior
+----------------------------------
 
-## ⚡ Step 1: Download the Script
+### Option A: Install via npm
+
+Use the published npm package to install the global `bom` command:
+
+```bash
+npm install -g clean-bom-senior
+bom --help
+```
+
+This is the fastest option if you already use Node.js and npm on your machine.
+
+### Option B: Download from GitHub
 
 Get the latest version from the GitHub repository:
 
@@ -27,6 +40,22 @@ curl -O https://raw.githubusercontent.com/paulmann/Clean_BOM_Senior/main/clean-b
 
 # Make it executable
 chmod +x clean-bom-senior.sh
+```
+
+🔒 Step 2: Check Your Files
+---------------------------
+
+Before making changes, preview what will be done:
+
+```bash
+# Dry-run: See what will change without modifying anything
+./clean-bom-senior.sh --dry-run /path/to/your/files
+```
+
+If you installed via npm, you can use the global command instead:
+
+```bash
+bom --dry-run /path/to/your/files
 ```
 
 ---
