@@ -35,6 +35,7 @@ Our documentation is organized into focused learning paths:
 
 - **[CI/CD Integration Guide](CI-CD-Integration)** — Automate BOM removal in your pipeline
 - GitHub Actions, GitLab CI, Jenkins, Docker examples
+- **[Agent Integration](Agent-Integration)** — give an LLM agent the rule as a skill plus a pointer in its always-loaded rules; which implementation to call on Linux vs Windows, and how to install the tool when it is missing
 
 ### 🆘 Support
 

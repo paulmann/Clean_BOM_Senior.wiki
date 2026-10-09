@@ -21,6 +21,7 @@ Use this page to find exactly what you're looking for in the Clean BOM Senior do
 ### Reference
 - **[Command-Line-Reference](Command-Line-Reference)** — All flags, options, parameters
 - **[CI-CD-Integration](CI-CD-Integration)** — GitHub Actions, GitLab, Jenkins, Docker examples
+- **[Agent-Integration](Agent-Integration)** — skills + rules pointer for LLM agents, per-platform entry points, installing the tool
 
 ### Support
 - **[Troubleshooting-Guide](Troubleshooting-Guide)** — 12 problems with solutions
